@@ -1,0 +1,82 @@
+body {
+  background-color: #999999;
+}
+
+#wrapper {
+  margin: 24px auto;
+  width: 1200px;
+  border: 1px solid black;
+  padding: 24px;
+  background-color: #ffffff;
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  grid-column-gap: 24px;
+  grid-template-rows: 200px; /* This is for the dummy columns, replace or delete */
+}
+
+a {
+   list-style-type: none;
+    padding: 0;
+    margin: 0;
+    width: 150px;
+    padding: 0px;
+    margin-bottom: 100px;
+    margin-top: 20px;
+    margin-right: 20px;
+    margin-left: 150px;
+    display: inline-block;
+    color: rgb(255, 0, 0);
+    text-decoration: none;
+    font-weight: bold;
+    display: block;
+    grid-column: span 4;
+    font-size: 30px;;
+}
+
+a:hover {
+    color:rgb(95, 0, 0);
+}
+
+/* a:visited {
+    color:rgb(0, 0, 0);
+} */
+
+img {
+  grid-column: span 5;   
+  height: 100px;
+  width: auto;
+  justify-self: end;     
+  align-self: center;
+}
+
+h1 {
+  grid-column: span 7;  
+  text-align: left;
+  font-size: 50px;
+  align-self: center;
+  margin: 0;
+}
+
+p:first-of-type {
+  margin-top: 100px;      
+}
+
+p {
+  text-indent: 40px;
+  grid-column: span 12;
+  color: rgb(255, 0, 0);
+  text-align: left;
+  font-size: 18px;
+  line-height: 1.6;
+  max-width: 900px;         
+  margin: 20px auto 0 auto;
+}
+
+footer {
+  grid-column: span 12;     
+  text-align: center;       
+  margin-top: 80px;         
+  padding-top: 20px;        
+  font-size: 14px;
+  color: #666666;  
+}
