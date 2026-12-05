@@ -1,0 +1,112 @@
+body {
+  background-color: #ffffff;
+}
+
+#wrapper {
+  margin: 24px auto;
+  width: 1200px;
+  /* border: 1px solid black; */
+  padding: 24px;
+  background-color: #ffffff;
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  grid-column-gap: 24px;
+  grid-template-rows: 200px; /* This is for the dummy columns, replace or delete */
+}
+
+a {
+    background-color: rgb(31, 31, 31);
+    font-family: "Playfair Display", serif;
+    font-optical-sizing: auto;
+    font-weight: bold;
+    font-style: normal;
+    list-style-type: none;
+    padding: 10px 24px;
+    border: 2px solid #999;
+    border-radius: 10px;
+    margin: 20px auto 0 auto;
+    color: rgb(255, 0, 0);
+    text-decoration: none;
+    display: block;
+    grid-column: span 4;
+    align-self: start;
+    font-size: 30px;
+    text-align: center;
+}
+
+.bi-instagram {
+    background-color: rgb(31, 31, 31);
+    font-family: "Playfair Display", serif;
+    font-optical-sizing: auto;
+    font-weight: bold;
+    font-style: normal;
+    list-style-type: none;
+    padding: 10px 24px;
+    border: 2px solid #999;
+    border-radius: 10px;
+    margin: 20px auto 0 auto;
+    color: rgb(255, 0, 0);
+    text-decoration: none;
+    display: block;
+    grid-column: span 12;
+    align-self: center;
+    font-size: 30px;
+    text-align: center;
+}
+
+a:hover {
+    color:rgb(95, 0, 0);
+    background-color: rgb(145, 145, 145);
+}
+
+/* a:visited {
+    color:rgb(0, 0, 0);
+} */
+
+img {
+  grid-column: span 5;   
+  height: 100px;
+  width: auto;
+  justify-self: end;     
+  align-self: center;
+}
+
+h1 {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+  grid-column: span 7;  
+  text-align: left;
+  font-size: 50px;
+  align-self: center;
+  margin: 0;
+}
+
+p:first-of-type {
+  margin-top: 100px;      
+}
+
+p {
+  font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  text-indent: 40px;
+  grid-column: span 12;
+  color: rgb(255, 0, 0);
+  text-align: left;
+  font-size: 18px;
+  line-height: 1.6;
+  max-width: 900px;         
+  margin: 20px auto 0 auto;
+}
+
+footer {
+  grid-column: span 12;     
+  text-align: center;       
+  margin-top: 80px;         
+  padding-top: 20px;        
+  font-size: 14px;
+  color: #666666;  
+}
