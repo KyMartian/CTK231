@@ -34,6 +34,14 @@ a {
     text-align: center;
 }
 
+a img{
+    list-style-type: none;
+    color: rgb(255, 0, 0);
+    text-decoration: none;
+    grid-column: span 4;
+    align-self: start;
+}
+
 a:hover {
     color:rgb(95, 0, 0);
     background-color: rgb(145, 145, 145);
